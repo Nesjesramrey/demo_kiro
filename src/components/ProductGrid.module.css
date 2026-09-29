@@ -1,0 +1,75 @@
+/*
+ * Scoped styles for the product grid (Requirements 2.3, 2.4, 6.1, 6.2, 6.3).
+ *
+ * Responsive column rules are driven by the design's breakpoint tokens
+ * (--breakpoint-md: 768px, --breakpoint-lg: 1024px in tokens.css). CSS custom
+ * properties cannot be used inside a media-query condition, so the numeric
+ * thresholds are duplicated here; tokens.css documents 768px and 1024px as the
+ * single source of truth.
+ *
+ * Bands (unified with the Navigation_Bar breakpoints):
+ *   <= 768px          -> 1 column           (Req 2.4 lower bound, Req 6.1)
+ *   > 768px, <= 1024px -> 2 columns (>= 2)   (Req 2.4, Req 6.2)
+ *   > 1024px          -> 3-5 columns         (Req 2.3, Req 6.3)
+ */
+
+.grid {
+  display: grid;
+  gap: var(--space-4);
+
+  /* Reset the <ul> list chrome; the grid is a semantic list of products. */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  /*
+   * Base band: viewport <= 768px renders a single column with one card per row
+   * (Requirements 2.4 lower bound, 6.1). This is the mobile-first default; the
+   * min-width media queries below widen the layout at larger viewports.
+   */
+  grid-template-columns: 1fr;
+}
+
+.cell {
+  /* The grid cell stretches so every card shares the row height. */
+  display: flex;
+}
+
+/*
+ * Middle band: 768px < viewport <= 1024px renders at least 2 columns
+ * (Requirements 2.4, 6.2). The upper bound (1024px) prevents this rule from
+ * bleeding into the wide band below.
+ */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/*
+ * Wide band: viewport > 1024px renders a grid of no fewer than 3 and no more
+ * than 5 columns (Requirements 2.3, 6.3).
+ *
+ * A fixed 3-column layout satisfies both bounds at the >1024px entry point.
+ * The wider sub-bands below step the count up to 4 and then 5 columns as space
+ * allows, never exceeding the 5-column maximum.
+ */
+@media (min-width: 1025px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Roomier desktops: 4 columns (still within the 3-5 range). */
+@media (min-width: 1280px) {
+  .grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Wide desktops: 5 columns, the maximum permitted by Requirement 2.3. */
+@media (min-width: 1600px) {
+  .grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

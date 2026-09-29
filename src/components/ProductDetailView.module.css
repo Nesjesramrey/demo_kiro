@@ -1,0 +1,198 @@
+/*
+ * Scoped styles for the Product_Detail_View (Requirements 3.2-3.8).
+ *
+ * The layout reserves a fixed-aspect media box so the real image and the
+ * onError placeholder occupy identical dimensions and the page does not reflow
+ * (Req 3.4). The "Add to Cart" control uses the contrasting accent fill token
+ * so it is visually distinguished from every other control in the view
+ * (Req 3.8); the back-to-catalog control uses a plain/link treatment so the
+ * accent stands alone.
+ */
+
+.detail {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: var(--space-5);
+}
+
+/*
+ * Back-to-catalog control (Req 3.7). Rendered as a low-emphasis link/button so
+ * it never competes with the accent-filled "Add to Cart" control.
+ */
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  margin-bottom: var(--space-5);
+  padding: var(--space-2) var(--space-3);
+  background: transparent;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  color: var(--color-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.back:hover {
+  background-color: var(--color-surface);
+}
+
+/* Two-column layout on wide viewports; stacks below the medium breakpoint. */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 768px) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+}
+
+/*
+ * Reserved media box with a fixed aspect ratio. Both the <img> and the
+ * placeholder fill this box, so the layout keeps identical dimensions whether
+ * or not the image loads (Req 3.4).
+ */
+.media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*
+ * Placeholder shown when the product image fails to load. Fills the same
+ * reserved box and surfaces the descriptive alt text (Req 3.4, 6.5).
+ */
+.placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: var(--space-4);
+  box-sizing: border-box;
+}
+
+.placeholderText {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-base);
+  text-align: center;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.name {
+  margin: 0;
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: var(--color-text);
+}
+
+.price {
+  margin: 0;
+  font-size: var(--font-size-xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.description {
+  margin: 0;
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+}
+
+/* Specifications section (Req 3.5, 3.6). */
+.specsHeading {
+  margin: 0 0 var(--space-2);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.specs {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: var(--space-2) var(--space-5);
+  margin: 0;
+}
+
+.specName {
+  margin: 0;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
+}
+
+.specValue {
+  margin: 0;
+  color: var(--color-text);
+}
+
+.noSpecs {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-style: italic;
+}
+
+/*
+ * "Add to Cart" control (Req 3.8). Uses the contrasting accent fill token so it
+ * is visually distinguished from every other control in the view. Presentational
+ * only — no cart or transaction behavior is in scope.
+ */
+.addToCart {
+  align-self: flex-start;
+  margin-top: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  background-color: var(--color-accent);
+  color: var(--color-text-on-accent);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  cursor: pointer;
+}
+
+.addToCart:hover {
+  background-color: var(--color-accent-hover);
+}
+
+/* Unavailable state (Req 3.2). */
+.unavailable {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-5);
+  text-align: center;
+}
+
+.unavailableHeading {
+  margin: 0 0 var(--space-3);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.unavailableText {
+  margin: 0 0 var(--space-5);
+  color: var(--color-text-muted);
+}

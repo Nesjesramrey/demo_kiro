@@ -1,0 +1,80 @@
+/*
+ * Scoped styles for the Contact view (Requirement 5.7).
+ *
+ * The form and the store contact details share one layout container and sit
+ * adjacent to each other so the details are visible without scrolling away
+ * from the form. On wide viewports they sit side by side; on narrow viewports
+ * they stack, with the details kept close to the form. Colors, spacing, and
+ * typography come from the design tokens in tokens.css.
+ */
+
+.view {
+  padding: var(--space-6) var(--space-4);
+  max-width: 64rem;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 0 0 var(--space-5);
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+/*
+ * Adjacent layout: details next to the form. Wraps so on narrow viewports the
+ * details move directly beneath the form, staying visible with it (Req 5.7).
+ */
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  align-items: flex-start;
+}
+
+.details {
+  flex: 1 1 16rem;
+  min-width: 14rem;
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.detailsHeading {
+  margin: 0 0 var(--space-3);
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.detailItem {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  margin: 0 0 var(--space-3);
+}
+
+.detailItem:last-child {
+  margin-bottom: 0;
+}
+
+.detailLabel {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-muted);
+}
+
+.detailValue {
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+}
+
+.detailLink {
+  font-size: var(--font-size-base);
+  color: var(--color-primary);
+}
+
+.detailLink:hover {
+  color: var(--color-primary-hover);
+}

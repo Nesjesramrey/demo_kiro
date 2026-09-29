@@ -1,0 +1,448 @@
+{
+  "pbtResults": {
+    "2.2 Write property test for combined filtering": {
+      "status": "passed",
+      "lastRunTimestamp": 1790623091689
+    },
+    "2.3 Write property test for empty/whitespace search": {
+      "status": "passed",
+      "lastRunTimestamp": 1790703159664
+    }
+  },
+  "executionHistory": {
+    "1.1 Initialize the Vite React + TypeScript project and test tooling": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181375074
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181387057
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181735414
+      }
+    ],
+    "1.2 Define shared domain types and design tokens": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181375407
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181739085
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182090786
+      }
+    ],
+    "2.1 Implement `matchesSearch` and `filterProducts`": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181375725
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182096673
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182215149
+      }
+    ],
+    "2.4 Implement `distinctCategories`": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181376019
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182097591
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182216039
+      }
+    ],
+    "3.1 Implement product lookup and page selection": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181376173
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182098520
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182216979
+      }
+    ],
+    "3.4 Implement `truncateName` and `formatPrice`": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181376302
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182100189
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182218398
+      }
+    ],
+    "4.1 Implement `validateContactForm`": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181376440
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182100961
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182221554
+      }
+    ],
+    "5. Checkpoint - domain layer complete": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181376588
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182237431
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182257758
+      }
+    ],
+    "6.1 Author the Mock_Data module": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181376707
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182262788
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182574954
+      }
+    ],
+    "7.1 Implement the App shell with persistent Navigation_Bar and router": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181376822
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182590560
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182811952
+      }
+    ],
+    "7.2 Implement `NavigationBar` with responsive collapsible menu": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181376965
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182812929
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206691450
+      }
+    ],
+    "8.1 Implement `ProductCard` with image fallback": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181377106
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206698104
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206815951
+      }
+    ],
+    "8.2 Implement `ProductGrid` with responsive columns": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181377269
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206698238
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206817207
+      }
+    ],
+    "8.3 Implement `CategoryFilter` and `SearchControl`": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181377441
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206699313
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206817968
+      }
+    ],
+    "8.4 Implement `CatalogView` wiring filter, search, grid, and empty states": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181377640
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206822799
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206976782
+      }
+    ],
+    "9. Checkpoint - catalog and navigation complete": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181377871
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206983449
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206997604
+      }
+    ],
+    "10.1 Implement `ProductDetailView`": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181378091
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206823751
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206977663
+      }
+    ],
+    "11.1 Implement `ContactForm` and `ContactView`": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181378241
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206824959
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206978713
+      }
+    ],
+    "12.1 Wire all views into routes with Mock_Data": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181378451
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790207001276
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790207078466
+      }
+    ],
+    "13. Final checkpoint - Ensure all tests pass": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790181378623
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790207082563
+      },
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790207099008
+      }
+    ],
+    "1. Scaffold the project and shared foundations": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182090936
+      }
+    ],
+    "2. Implement filtering, search, and category derivation (domain)": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182216232
+      }
+    ],
+    "3. Implement lookup, formatting, and pagination (domain)": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182218522
+      }
+    ],
+    "4. Implement contact form validation (domain)": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182221721
+      }
+    ],
+    "6. Create mock data and property-test generators": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790182575254
+      }
+    ],
+    "7. Build the app shell, styling foundation, and routing": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206691565
+      }
+    ],
+    "8. Build the catalog view with filter, search, and grid": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206976884
+      }
+    ],
+    "10. Build the product detail view": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206977807
+      }
+    ],
+    "11. Build the contact view and form": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790206978812
+      }
+    ],
+    "12. Final wiring and accessibility verification": [
+      {
+        "executionId": "a89437cb-14a8-4553-8377-9949ced2cb43",
+        "chatSessionId": "sess_3a7bb54f-1dd6-409e-897e-ee7a86406d9a",
+        "timestamp": 1790207078557
+      }
+    ],
+    "2.2 Write property test for combined filtering": [
+      {
+        "executionId": "cee11863-7bbf-453f-8929-cc49755f3820",
+        "chatSessionId": "sess_a59b18ac-6eca-4497-9ba5-8b6b65b05cfa",
+        "timestamp": 1790623013301
+      },
+      {
+        "executionId": "cee11863-7bbf-453f-8929-cc49755f3820",
+        "chatSessionId": "sess_a59b18ac-6eca-4497-9ba5-8b6b65b05cfa",
+        "timestamp": 1790623108423
+      }
+    ],
+    "2.3 Write property test for empty/whitespace search": [
+      {
+        "executionId": "65a12c10-0429-4108-9621-b8d519101758",
+        "chatSessionId": "sess_ed965f28-9614-4f05-9077-9b0122df0b8f",
+        "timestamp": 1790703086557
+      },
+      {
+        "executionId": "65a12c10-0429-4108-9621-b8d519101758",
+        "chatSessionId": "sess_ed965f28-9614-4f05-9077-9b0122df0b8f",
+        "timestamp": 1790703171861
+      }
+    ]
+  }
+}
