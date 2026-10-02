@@ -1,13 +1,5 @@
-/*
- * Scoped styles for the Product_Card (Requirements 2.2, 2.6, 3.1, 6.4, 6.5).
- *
- * The card is a single interactive Link, so keyboard focus lands on the whole
- * card and the global :focus-visible ring (tokens.css) provides the visible
- * focus indicator (Req 6.7, 6.8).
- *
- * The media box has a fixed aspect ratio so the real image and the placeholder
- * occupy identical reserved dimensions; on image load failure the grid does not
- * reflow (Req 2.6).
+﻿/*
+ * ProductCard - Google style
  */
 
 .card {
@@ -16,28 +8,25 @@
   overflow: hidden;
   background-color: var(--color-bg);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
-  box-shadow: var(--shadow-card);
+  border-radius: var(--radius-lg);
   color: var(--color-text);
   text-decoration: none;
   height: 100%;
-  transition: box-shadow 0.15s ease-in-out;
+  transition: all var(--transition-base);
 }
 
 .card:hover {
-  box-shadow: 0 4px 10px rgba(26, 29, 36, 0.2);
+  border-color: var(--color-google-blue);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
 }
 
-/*
- * Reserved media box with a fixed aspect ratio. Both the <img> and the
- * placeholder fill this box, so the card dimensions are identical whether or
- * not the image loads (Req 2.6).
- */
 .media {
   position: relative;
   width: 100%;
   aspect-ratio: 4 / 3;
   background-color: var(--color-surface);
+  overflow: hidden;
 }
 
 .image {
@@ -45,22 +34,22 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform var(--transition-slow);
 }
 
-/*
- * Placeholder shown when the product image fails to load. It fills the same
- * reserved box and surfaces the descriptive alt text (Req 6.5).
- */
+.card:hover .image {
+  transform: scale(1.02);
+}
+
 .placeholder {
   display: flex;
   align-items: center;
   justify-content: center;
   width: 100%;
   height: 100%;
-  padding: var(--space-3);
+  padding: var(--space-4);
   box-sizing: border-box;
   background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
 }
 
 .placeholderText {
@@ -76,21 +65,21 @@
 .body {
   display: flex;
   flex-direction: column;
-  gap: var(--space-1);
-  padding: var(--space-3) var(--space-4);
+  gap: var(--space-2);
+  padding: var(--space-4);
 }
 
 .name {
   margin: 0;
   font-size: var(--font-size-base);
   font-weight: var(--font-weight-medium);
-  line-height: var(--line-height-tight);
+  line-height: var(--line-height-snug);
   color: var(--color-text);
 }
 
 .price {
   margin: 0;
   font-size: var(--font-size-lg);
-  font-weight: var(--font-weight-bold);
-  color: var(--color-text);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-google-green);
 }

@@ -1,0 +1,29 @@
+﻿{
+  "project": {
+    "name": "Voltcore Electronics Storefront",
+    "type": "react-typescript",
+    "framework": "vite"
+  },
+  "steering": {
+    "defaultInclusion": "auto",
+    "files": [
+      "project-overview.md",
+      "react-components.md",
+      "testing.md"
+    ]
+  },
+  "skills": [
+    "create-component.md",
+    "add-product.md",
+    "add-design-token.md"
+  ],
+  "agents": [
+    "component-builder.md",
+    "test-writer.md",
+    "accessibility-auditor.md"
+  ],
+  "policies": [
+    "code-quality.md",
+    "security.md"
+  ]
+}

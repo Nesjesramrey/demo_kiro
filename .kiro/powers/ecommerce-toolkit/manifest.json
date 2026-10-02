@@ -1,0 +1,34 @@
+﻿{
+  "name": "ecommerce-toolkit",
+  "version": "1.0.0",
+  "description": "E-commerce development toolkit for Voltcore Electronics storefront",
+  "author": "Voltcore Team",
+  "keywords": ["ecommerce", "catalog", "products", "pricing", "inventory"],
+  "skills": [
+    {
+      "name": "generate-product",
+      "description": "Generate a new product with all required fields"
+    },
+    {
+      "name": "validate-catalog",
+      "description": "Validate catalog data integrity and accessibility"
+    },
+    {
+      "name": "price-calculator",
+      "description": "Calculate prices with discounts, taxes, and currency formatting"
+    },
+    {
+      "name": "bulk-product-import",
+      "description": "Import multiple products from JSON or CSV"
+    }
+  ],
+  "steeringFiles": [
+    "catalog-management.md",
+    "pricing-guidelines.md"
+  ],
+  "tools": {
+    "productGenerator": "tools/product-generator.ts",
+    "catalogValidator": "tools/catalog-validator.ts",
+    "priceCalculator": "tools/price-calculator.ts"
+  }
+}

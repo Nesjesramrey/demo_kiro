@@ -1,50 +1,40 @@
-/*
- * Scoped styles for the Contact view (Requirement 5.7).
- *
- * The form and the store contact details share one layout container and sit
- * adjacent to each other so the details are visible without scrolling away
- * from the form. On wide viewports they sit side by side; on narrow viewports
- * they stack, with the details kept close to the form. Colors, spacing, and
- * typography come from the design tokens in tokens.css.
+﻿/*
+ * ContactView - Google style
  */
 
 .view {
-  padding: var(--space-6) var(--space-4);
-  max-width: 64rem;
+  padding: var(--space-6) var(--space-5);
+  max-width: 900px;
   margin: 0 auto;
 }
 
 .title {
-  margin: 0 0 var(--space-5);
-  font-size: var(--font-size-2xl);
-  font-weight: var(--font-weight-bold);
+  margin: 0 0 var(--space-6);
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-normal);
   color: var(--color-text);
 }
 
-/*
- * Adjacent layout: details next to the form. Wraps so on narrow viewports the
- * details move directly beneath the form, staying visible with it (Req 5.7).
- */
 .layout {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-6);
+  gap: var(--space-8);
   align-items: flex-start;
 }
 
 .details {
   flex: 1 1 16rem;
   min-width: 14rem;
-  padding: var(--space-4) var(--space-5);
+  padding: var(--space-5);
   background-color: var(--color-surface);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg);
+  border-left: 4px solid var(--color-google-blue);
 }
 
 .detailsHeading {
-  margin: 0 0 var(--space-3);
-  font-size: var(--font-size-lg);
-  font-weight: var(--font-weight-bold);
+  margin: 0 0 var(--space-4);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
   color: var(--color-text);
 }
 
@@ -52,7 +42,7 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-1);
-  margin: 0 0 var(--space-3);
+  margin: 0 0 var(--space-4);
 }
 
 .detailItem:last-child {
@@ -60,9 +50,11 @@
 }
 
 .detailLabel {
-  font-size: var(--font-size-sm);
+  font-size: var(--font-size-xs);
   font-weight: var(--font-weight-medium);
   color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wide);
 }
 
 .detailValue {
@@ -72,9 +64,12 @@
 
 .detailLink {
   font-size: var(--font-size-base);
-  color: var(--color-primary);
+  color: var(--color-google-blue);
+  text-decoration: none;
+  transition: color var(--transition-fast);
 }
 
 .detailLink:hover {
-  color: var(--color-primary-hover);
+  color: var(--color-google-blue-hover);
+  text-decoration: underline;
 }

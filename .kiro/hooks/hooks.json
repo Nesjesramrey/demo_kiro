@@ -1,0 +1,20 @@
+﻿{
+  "hooks": [
+    {
+      "name": "pre-commit-lint",
+      "description": "Run TypeScript check before commits",
+      "event": "onFileChange",
+      "pattern": "**/*.{ts,tsx}",
+      "command": "npx tsc --noEmit",
+      "enabled": true
+    },
+    {
+      "name": "test-on-domain-change",
+      "description": "Run domain tests when domain files change",
+      "event": "onFileChange",
+      "pattern": "src/domain/**/*.ts",
+      "command": "npx vitest run src/domain/",
+      "enabled": true
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-// Static Mock_Data module: the single source of truth for the storefront.
+﻿// Static Mock_Data module: the single source of truth for the storefront.
 //
 // There is no backend in this phase, so every list, filter option, and detail
 // view is derived from this one in-memory product collection. The data mirrors
@@ -32,10 +32,7 @@ const store: MockData["store"] = {
 /**
  * The catalog products.
  *
- * Deliberately spans multiple categories, varied integer minor-unit prices, at
- * least one name longer than 80 characters (for truncation testing), non-empty
- * `imageAlt` on every entry, and at least one product with an empty
- * `specifications` array.
+ * Using Unsplash images for realistic product photos.
  */
 const products: Product[] = [
   {
@@ -44,7 +41,7 @@ const products: Product[] = [
     category: "Laptops",
     priceMinorUnits: 129900,
     currencySymbol: "$",
-    imageUrl: "/images/products/aurora-14.jpg",
+    imageUrl: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600&h=450&fit=crop",
     imageAlt: "Aurora 14 Ultrabook shown open at a three-quarter angle",
     description:
       "A thin-and-light 14-inch ultrabook with an all-day battery and a color-accurate display for work and creative tasks.",
@@ -62,7 +59,7 @@ const products: Product[] = [
     category: "Smartphones",
     priceMinorUnits: 89900,
     currencySymbol: "$",
-    imageUrl: "/images/products/nimbus-x.jpg",
+    imageUrl: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=450&fit=crop",
     imageAlt: "Nimbus X smartphone standing upright with its screen illuminated",
     description:
       "A flagship 5G smartphone with a titanium frame, an adaptive 120Hz display, and a triple-camera system.",
@@ -79,7 +76,7 @@ const products: Product[] = [
     category: "Audio",
     priceMinorUnits: 24999,
     currencySymbol: "$",
-    imageUrl: "/images/products/echo-pro.jpg",
+    imageUrl: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=450&fit=crop",
     imageAlt: "Echo Pro over-ear headphones in matte black",
     description:
       "Over-ear wireless headphones with active noise cancellation and up to 30 hours of playback per charge.",
@@ -95,7 +92,7 @@ const products: Product[] = [
     category: "Wearables",
     priceMinorUnits: 19900,
     currencySymbol: "$",
-    imageUrl: "/images/products/pulse-2.jpg",
+    imageUrl: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&h=450&fit=crop",
     imageAlt: "Pulse 2 smartwatch displaying a heart-rate reading",
     description:
       "A lightweight fitness smartwatch with continuous heart-rate tracking, GPS, and a five-day battery.",
@@ -111,7 +108,7 @@ const products: Product[] = [
     category: "Monitors",
     priceMinorUnits: 44900,
     currencySymbol: "$",
-    imageUrl: "/images/products/vista-27.jpg",
+    imageUrl: "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&h=450&fit=crop",
     imageAlt: "Vista 27 4K monitor on a slim desk stand",
     description:
       "A 27-inch 4K IPS monitor with wide color coverage and adjustable ergonomic stand for productivity and creative work.",
@@ -127,7 +124,7 @@ const products: Product[] = [
     category: "Accessories",
     priceMinorUnits: 12900,
     currencySymbol: "$",
-    imageUrl: "/images/products/tactile-75.jpg",
+    imageUrl: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600&h=450&fit=crop",
     imageAlt: "Tactile 75 compact mechanical keyboard with backlit keys",
     description:
       "A 75% layout mechanical keyboard with hot-swappable tactile switches and per-key backlighting.",
@@ -141,7 +138,7 @@ const products: Product[] = [
     category: "Tablets",
     priceMinorUnits: 59900,
     currencySymbol: "$",
-    imageUrl: "/images/products/canvas-11.jpg",
+    imageUrl: "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600&h=450&fit=crop",
     imageAlt: "Canvas 11 tablet with a detachable stylus resting beside it",
     description:
       "An 11-inch tablet with stylus support, a laminated display, and all-day battery for note-taking and media.",
@@ -157,13 +154,80 @@ const products: Product[] = [
     category: "Audio",
     priceMinorUnits: 7900,
     currencySymbol: "$",
-    imageUrl: "/images/products/orbit-mini.jpg",
+    imageUrl: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&h=450&fit=crop",
     imageAlt: "Orbit Mini cylindrical portable speaker in teal",
     description:
       "A pocket-sized waterproof Bluetooth speaker with rich bass and up to 12 hours of playback.",
     specifications: [
       { name: "Battery life", value: "12 hours" },
       { name: "Water resistance", value: "IP67" },
+    ],
+  },
+  {
+    id: "camera-prism-z",
+    name: "Prism Z Mirrorless Camera",
+    category: "Cameras",
+    priceMinorUnits: 189900,
+    currencySymbol: "$",
+    imageUrl: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=600&h=450&fit=crop",
+    imageAlt: "Prism Z mirrorless camera with attached lens",
+    description:
+      "A professional-grade mirrorless camera with 45MP sensor, 4K video recording, and advanced autofocus system.",
+    specifications: [
+      { name: "Sensor", value: "45 MP Full Frame" },
+      { name: "Video", value: "4K 60fps" },
+      { name: "ISO Range", value: "100-51200" },
+      { name: "Autofocus", value: "693 points" },
+    ],
+  },
+  {
+    id: "earbuds-whisper",
+    name: "Whisper True Wireless Earbuds",
+    category: "Audio",
+    priceMinorUnits: 14900,
+    currencySymbol: "$",
+    imageUrl: "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600&h=450&fit=crop",
+    imageAlt: "Whisper wireless earbuds in charging case",
+    description:
+      "Premium true wireless earbuds with active noise cancellation, transparency mode, and 8 hours of playback.",
+    specifications: [
+      { name: "Battery life", value: "8 hours (32 with case)" },
+      { name: "Connectivity", value: "Bluetooth 5.2" },
+      { name: "Water resistance", value: "IPX4" },
+    ],
+  },
+  {
+    id: "laptop-storm-16",
+    name: "Storm 16 Gaming Laptop",
+    category: "Laptops",
+    priceMinorUnits: 219900,
+    currencySymbol: "$",
+    imageUrl: "https://images.unsplash.com/photo-1603302576837-37561b2e2302?w=600&h=450&fit=crop",
+    imageAlt: "Storm 16 gaming laptop with RGB keyboard illumination",
+    description:
+      "A powerful 16-inch gaming laptop with high-refresh display, dedicated graphics, and advanced cooling system.",
+    specifications: [
+      { name: "Screen size", value: "16 inches 165Hz" },
+      { name: "Processor", value: "12-core, 4.5 GHz" },
+      { name: "Graphics", value: "RTX 4070" },
+      { name: "Memory", value: "32 GB" },
+      { name: "Storage", value: "1 TB NVMe SSD" },
+    ],
+  },
+  {
+    id: "charger-power-hub",
+    name: "Power Hub 100W Charger",
+    category: "Accessories",
+    priceMinorUnits: 6900,
+    currencySymbol: "$",
+    imageUrl: "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=600&h=450&fit=crop",
+    imageAlt: "Power Hub compact multi-port charger in white",
+    description:
+      "A compact 100W GaN charger with 4 ports for charging laptops, tablets, and phones simultaneously.",
+    specifications: [
+      { name: "Total power", value: "100W" },
+      { name: "Ports", value: "2x USB-C, 2x USB-A" },
+      { name: "Technology", value: "GaN" },
     ],
   },
 ];
