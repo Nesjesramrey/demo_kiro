@@ -6,6 +6,7 @@
 import { describe, it, expect } from 'vitest';
 import fc from 'fast-check';
 import { filterProducts, matchesSearch, ALL_CATEGORY } from './filtering';
+import { categoryFilterOptions } from './categories';
 import type { Product } from './types';
 
 // A small, fixed pool of category keys keeps generated products, category
@@ -113,6 +114,49 @@ describe('matchesSearch — Property 2: empty/whitespace search imposes no name 
         expect(searchText.trim()).toBe('');
         expect(matchesSearch(productName, searchText)).toBe(true);
       }),
+      { numRuns: 100 },
+    );
+  });
+});
+
+// Feature: electronics-ecommerce-design, Property 3: Category options are
+// exactly the distinct product categories plus "All"
+
+// Category pool deliberately small (shared categories across products) and
+// includes the reserved literal "All" so it can't produce a duplicate option.
+const categoryPoolArb = fc.constantFrom(
+  'Phones',
+  'Laptops',
+  'Audio',
+  'Cameras',
+  'Wearables',
+  'All',
+);
+
+const productWithCategoryArb: fc.Arbitrary<Product> = productArb.chain(
+  (product) =>
+    categoryPoolArb.map((category) => ({ ...product, category })),
+);
+
+describe('categoryFilterOptions — Property 3: options are distinct categories plus "All"', () => {
+  it('equals the distinct product categories ∪ {"All"} with no extras, omissions, or duplicates', () => {
+    // **Validates: Requirements 4.1**
+    fc.assert(
+      fc.property(
+        fc.array(productWithCategoryArb, { maxLength: 30 }),
+        (products) => {
+          const options = categoryFilterOptions(products);
+
+          const expected = new Set<string>(products.map((p) => p.category));
+          expected.add(ALL_CATEGORY);
+
+          // No omissions or extras.
+          expect(new Set(options)).toEqual(expected);
+          // No duplicates: exactly one "All" and each category once.
+          expect(options.length).toBe(expected.size);
+          expect(options.filter((o) => o === ALL_CATEGORY)).toHaveLength(1);
+        },
+      ),
       { numRuns: 100 },
     );
   });

@@ -45,7 +45,7 @@ Each task builds on the previous ones and ends with wiring things together so no
     - Provide a helper that produces the Category_Filter option list (distinct categories plus the single "All" option).
     - _Requirements: 4.1_
 
-  - [ ]* 2.5 Write property test for category options
+  - [x] 2.5 Write property test for category options
     - **Property 3: Category options are exactly the distinct product categories plus "All"**
     - Tag: `Feature: electronics-ecommerce-design, Property 3`
     - Generate arbitrary `Product[]` (including shared categories); assert the option set equals distinct categories ∪ {"All"} with no extras or omissions.

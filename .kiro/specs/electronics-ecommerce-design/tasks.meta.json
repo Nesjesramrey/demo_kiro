@@ -7,6 +7,10 @@
     "2.3 Write property test for empty/whitespace search": {
       "status": "passed",
       "lastRunTimestamp": 1790703159664
+    },
+    "2.5 Write property test for category options": {
+      "status": "passed",
+      "lastRunTimestamp": 1793990927166
     }
   },
   "executionHistory": {
@@ -442,6 +446,18 @@
         "executionId": "65a12c10-0429-4108-9621-b8d519101758",
         "chatSessionId": "sess_ed965f28-9614-4f05-9077-9b0122df0b8f",
         "timestamp": 1790703171861
+      }
+    ],
+    "2.5 Write property test for category options": [
+      {
+        "executionId": "c2d412c8-555d-44ad-af4a-bd322b5ea50e",
+        "chatSessionId": "sess_2ecd7790-f420-4327-95dc-17874301477b",
+        "timestamp": 1793990869916
+      },
+      {
+        "executionId": "c2d412c8-555d-44ad-af4a-bd322b5ea50e",
+        "chatSessionId": "sess_2ecd7790-f420-4327-95dc-17874301477b",
+        "timestamp": 1793990935194
       }
     ]
   }

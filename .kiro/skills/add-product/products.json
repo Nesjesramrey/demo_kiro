@@ -1,0 +1,13 @@
+{
+     id: "generated-id",
+     name: "Product Name",
+     category: "Category",
+     priceMinorUnits: priceInCents,
+     currencySymbol: "$",
+     imageUrl: "https://...",
+     imageAlt: "Descriptive alt text",
+     description: "Product description",
+     specifications: [
+       { name: "Spec", value: "Value" }
+     ],
+   }
