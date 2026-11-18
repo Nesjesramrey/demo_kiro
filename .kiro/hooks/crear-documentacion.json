@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Crear documentacion",
+      "trigger": "PostFileCreate",
+      "action": {
+        "type": "agent",
+        "prompt": "Necesito que se cree un archivo .md cada vez que genero el committ y que lo guarde en la carpeta de docs"
+      },
+      "description": "Crea la documentacion despues de generar una nueva funcionalidad",
+      "enabled": true
+    }
+  ]
+}
