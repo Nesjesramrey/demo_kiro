@@ -1,0 +1,8 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prime-seguridad",
+  "version": "1.0.0",
+  "description": "Auditoría de seguridad AWS para Prime MX: buckets públicos, puertos abiertos y accesos root",
+  "author": { "name": "Codster" },
+  "keywords": ["auditoria", "seguridad", "bucket", "puertos", "root", "iam"]
+}
